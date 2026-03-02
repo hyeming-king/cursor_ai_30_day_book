@@ -1,5 +1,5 @@
 # GitHub Pages에 정적 사이트 배포 (Static HTML)
-# 자기소개만들기 폴더 내용을 사이트 루트로 배포
+# 저장소 루트 전체 배포: 메인(index.html) + 각 폴더별 웹(introduce_myself/, ...)
 
 name: Deploy to GitHub Pages
 
@@ -33,7 +33,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "자기소개만들기"
+          path: "."
 
       - name: Deploy to GitHub Pages
         id: deployment
